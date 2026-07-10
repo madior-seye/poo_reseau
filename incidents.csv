@@ -1,0 +1,3 @@
+Site,Nom Équipement,Panne Signalée,Date de création,Statut Ticket
+Campus Dakar,FW-Dakar-Edge,Alerte de sécurité : Tentative d'intrusion DDOS détectée sur le port WAN.,2026-07-10 08:48:17.149189,Ouvert
+Campus Thiès,SW-Thies-Vlan,Surchauffe matérielle constatée sur le module SFP d'interconnexion.,2026-07-10 08:48:17.149189,Ouvert
